@@ -21,4 +21,5 @@ CHIP-Netとは、農業向けIoTの下位通信の為のハード仕様&プロ�
 
 ・アプリケーション層
 
- 2017/05 現在、テスト用のCHIP_NETモデムの開発中
+ 2017/05 現在、テスト用のCHIP_NETモデム・・・https://github.com/MABOT-POPO/CHIP_NET
+
